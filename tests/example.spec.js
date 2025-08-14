@@ -3,7 +3,9 @@ import { test, expect } from '@playwright/test';
 import {ai} from '@zerostep/playwright'
 
 test('AI Test Capailtity by kshitij', async ({ page }) => {
-  const aiArgs ={page,test}
+  const aiArgs ={page,test} //page = “the remote control for the browser tab.”
+
+//test = “the clipboard where we note down what’s happening in this test and whether it passed or failed.”
   await page.goto('https://rahulshettyacademy.com/seleniumPractise/#/offers'); //here await is used since java script is asynchronous and to avoid that error we need to write await
 
   const discountPrice=await ai("What is the Discount price of Tomato",aiArgs)
